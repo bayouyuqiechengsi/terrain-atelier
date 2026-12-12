@@ -1,0 +1,13 @@
+# Dependencies and generated output
+node_modules/
+dist/
+
+# Local tooling and logs
+*.log
+.DS_Store
+._*
+
+# Prototype notes that are not part of the published application
+AGENTS.md
+design-qa.md
+
