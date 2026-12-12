@@ -9,6 +9,7 @@ You can create complex terrain by uploading contour lines; You can set route poi
 
 <img width="1468" height="754" alt="截屏2026-12-12 17 43 57" src="https://github.com/user-attachments/assets/890facd5-ba07-443c-8053-fa7d11cacff6" />
 
+url: https://bayouyuqiechengsi.github.io/terrain-atelier/
 
 ## Local development
 
